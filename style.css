@@ -1,0 +1,104 @@
+body {
+    background-color: #ff0000; 
+    margin: 20px;
+}
+.padre {
+    background-color: #ff0000;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 60px 80px 100px 100px 100px 120px;
+    grid-template-areas: 
+        "a1 a1 a1 a1"
+        "a2 a3 a4 a4"
+        "a5 a5 a5 a6"
+        "a5 a5 a5 a7"
+        "a5 a5 a5 a8"
+        "a9 a10 a13 a13"
+        "a11 a12 a13 a13";
+}
+
+[class^="area"] {
+    background-color: #00ff4c; 
+    display: flex;
+    justify-content: center;
+  
+}
+
+
+.area1 { grid-area: a1; }
+.area2 {
+    grid-area: a2;}
+.area3 {
+    grid-area: a3; }
+.area4 {
+    grid-area: a4; }
+.area5 { 
+    grid-area: a5; } 
+.area6 { 
+    grid-area: a6; }
+.area7 { 
+    grid-area: a7; }
+.area8 { 
+    grid-area: a8; }
+.area9 { 
+    grid-area: a9; }
+.area10 { 
+    grid-area: a10; }
+.area11 { 
+    grid-area: a11; }
+.area12 { 
+    grid-area: a12; }
+.area13 { 
+    grid-area: a13; }
+
+
+.osito { 
+    width: 100px;
+    height: 140px;
+    position: relative;
+}
+
+
+.cuerpo {
+    width: 90px;
+    height: 80px;
+    background-color: #7f8c8d; 
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 5px;
+    border: 2px solid #2c3e50;
+}
+
+
+.cabeza {
+    width: 60px;
+    height: 55px;
+    background-color: #95a5a6; 
+    border-radius: 50%;
+    position: absolute;
+    top: 25px;
+    left: 20px;
+    border: 2px solid #2c3e50;
+    z-index: 2;
+}
+
+
+.oreja {
+    width: 20px;
+    height: 25px;
+    background-color: #2c3e50; 
+    border-radius: 50% 50% 10% 10%; 
+    position: absolute;
+    z-index: 1;
+}
+
+.oreja-izq { 
+    top: 15px; 
+    left: 22px; 
+}
+
+.oreja-der { 
+    top: 15px; 
+    right: 22px; }
